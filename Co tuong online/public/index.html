@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8" />
+    <title>Cờ Tướng Online Realtime</title>
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="chess.js"></script>
+    <script src="client.js"></script>
+
+    <style>
+        body { text-align: center; font-family: sans-serif; }
+        canvas { background: #f4d9b1; border: 2px solid #000; margin-top: 20px; }
+        #status { margin-top: 10px; font-size: 20px; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h2>CỜ TƯỚNG ONLINE (Realtime)</h2>
+
+    <input id="roomId" placeholder="Nhập mã phòng…" />
+    <button onclick="joinRoom()">Vào phòng</button>
+
+    <div id="status">Chưa vào phòng</div>
+
+    <canvas id="board" width="450" height="500"></canvas>
+</body>
+</html>
